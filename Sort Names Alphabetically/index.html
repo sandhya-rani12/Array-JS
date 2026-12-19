@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Sort Names Alphabetically</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>5. Sort Names Alphabetically</h2>
+
+    <!-- Controls -->
+    <div class="controls">
+      <input type="text" id="nameInput" placeholder="Enter a name">
+      <button class="btn-add" onclick="addName()">Add Name</button>
+      <button class="btn-sort" onclick="sortNames()">Sort</button>
+      <button class="btn-reset" onclick="resetNames()">Reset</button>
+    </div>
+
+    <div id="errorMsg" class="error"></div>
+
+    <!-- Display Section -->
+    <div class="display-box">
+      <ul id="namesList" class="names-list">
+        <li class="empty-state">No names added yet.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

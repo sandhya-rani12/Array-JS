@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter Even and Odd Numbers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Filter Even and Odd Numbers</h2>
+
+    <!-- Input & Controls -->
+    <div class="input-section">
+      <label for="numberInput">Enter a number:</label>
+      <input type="number" id="numberInput" placeholder="e.g. 14" step="any">
+      <div id="errorMsg" class="error"></div>
+
+      <div class="buttons">
+        <button class="btn-add" onclick="addNumber()">Add Number</button>
+        <button class="btn-even" onclick="showEven()">Show Even</button>
+        <button class="btn-odd" onclick="showOdd()">Show Odd</button>
+        <button class="btn-clear" onclick="clearArrays()">Clear</button>
+      </div>
+    </div>
+
+    <!-- All Entered Numbers -->
+    <div class="all-numbers-box">
+      <strong>All Numbers:</strong>
+      <span id="allNumbers">None</span>
+    </div>
+
+    <!-- Styled Boxes for Even and Odd Arrays -->
+    <div class="results-grid">
+      <div class="box even-box">
+        <h3>Even Numbers</h3>
+        <div id="evenList" class="number-list">Empty</div>
+      </div>
+
+      <div class="box odd-box">
+        <h3>Odd Numbers</h3>
+        <div id="oddList" class="number-list">Empty</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

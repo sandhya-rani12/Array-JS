@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search in an Array</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Search in an Array</h2>
+
+    <!-- Search Input Section -->
+    <div class="search-section">
+      <label for="searchInput">Enter a name or value to search:</label>
+      <div class="input-group">
+        <input type="text" id="searchInput" placeholder="e.g. Priya or 42">
+        <button class="btn-search" onclick="searchArray()">Search</button>
+      </div>
+    </div>
+
+    <!-- Array Display Section -->
+    <div class="display-section">
+      <h3>Array Elements:</h3>
+      <div id="arrayContainer" class="array-container"></div>
+    </div>
+
+    <!-- Result / Error Message Section -->
+    <div id="resultMessage" class="result-message">
+      Enter a value above and click Search.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

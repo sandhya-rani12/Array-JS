@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111827;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 760px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 28px 30px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  color: #000000;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+input[type="text"] {
+  width: 240px;
+  max-width: 100%;
+  padding: 9px 12px;
+  font-size: 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  color: #111827;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #0d6efd;
+}
+
+button {
+  padding: 9px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-add {
+  background-color: #0d6efd;
+}
+
+.btn-add:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-sort {
+  background-color: #0a58ca;
+}
+
+.btn-sort:hover {
+  background-color: #084298;
+}
+
+.btn-reset {
+  background-color: #0d6efd;
+}
+
+.btn-reset:hover {
+  background-color: #0b5ed7;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 14px;
+  min-height: 18px;
+  margin-bottom: 8px;
+}
+
+.display-box {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.names-list {
+  list-style: none;
+}
+
+.names-list li {
+  padding: 14px 18px;
+  font-size: 18px;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.names-list li:last-child {
+  border-bottom: none;
+}
+
+/* Alternating row colors */
+.names-list li:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.names-list li:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* Hover effect */
+.names-list li:not(.empty-state):hover {
+  background-color: #dbeafe;
+  padding-left: 24px;
+  cursor: pointer;
+}
+
+.empty-state {
+  color: #6b7280;
+  font-style: italic;
+}
